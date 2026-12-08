@@ -1,6 +1,4 @@
-# Hi my name is Hitesh Sai Emmaneni, my intern Id is EMP20260210-6160 and this project's title is Personal Information Manager
 
-# Welcome message
 print("*" * 50)
 print("     PERSONAL INFORMATION MANAGER     ")
 print("*" * 50,)
